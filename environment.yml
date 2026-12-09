@@ -1,0 +1,15 @@
+name: euclid-cdfs
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - scipy
+  - astropy
+  - matplotlib
+  - ipykernel
+  - pip
+  - pip:
+      - git+https://github.com/astropy/astroquery.git
+      - eazy>=0.8.6,<0.9
+      - git+https://github.com/ivastar/xrossfit.git
